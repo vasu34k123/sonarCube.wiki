@@ -1,1 +1,1 @@
-A
+https://docs.sonarqube.org/display/PLUG/Writing+Custom+Java+Rules+101
